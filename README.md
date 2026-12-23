@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sheevook is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://sheevook.com
+Sheevook provides a social media publishing platform that enables local businesses, health and beauty practices, and shops to create, schedule, and publish posts across 27 social platforms from a single interface. Users can draft content, customize it for each network, approve posts, and track engagement metrics such as calls, messages, and likes. The service offers tiered pricing plans for individual brands, growing businesses, and scale enterprises, with AI‑generated post suggestions and analytics to optimize outreach.
+
+**Areas:** Social Media · Marketing · SaaS · Publishing · Automation
+
+## Sheevook on APIs.io
+
+Everything profiled for Sheevook is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sheevook-com/](https://apis.io/providers/sheevook-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Sheevook Account API](https://apis.io/apis/sheevook-com/sheevook-com-account-api/) — What the key is.
+- [Sheevook Analytics API](https://apis.io/apis/sheevook-com/sheevook-com-analytics-api/) — How published posts performed, each figure labelled input, output or outcome.
+- [Sheevook Content API](https://apis.io/apis/sheevook-com/sheevook-com-content-api/) — Master copy and its per-platform versions.
+- [Sheevook Inbox API](https://apis.io/apis/sheevook-com/sheevook-com-inbox-api/) — The comments, mentions and messages Sheevook has pulled in. Read only.
+- [Sheevook Media API](https://apis.io/apis/sheevook-com/sheevook-com-media-api/) — Bring in images by address, or send an image or video file in parts.
+- [Sheevook Posts API](https://apis.io/apis/sheevook-com/sheevook-com-posts-api/) — What was published, is scheduled, or failed.
+- [Sheevook Webhooks API](https://apis.io/apis/sheevook-com/sheevook-com-webhooks-api/) — Be told when a post goes live, fails, is scheduled or waits for a person, and when a piece is created, sent for approval or approved.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sheevook Com Webhooks](https://apis.io/asyncapis/sheevook-com/sheevook-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Sheevook Agentic Access](https://apis.io/agentic-access/sheevook-com/sheevook-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Analytics](https://apis.io/schemas/sheevook-com/sheevook-com-analytics/)
+- [CreateDraft](https://apis.io/schemas/sheevook-com/sheevook-com-create-draft/)
+- [ImportMedia](https://apis.io/schemas/sheevook-com/sheevook-com-import-media/)
+- [InboxItem](https://apis.io/schemas/sheevook-com/sheevook-com-inbox-item/)
+- [MediaAsset](https://apis.io/schemas/sheevook-com/sheevook-com-media-asset/)
+- [ScheduleRequested](https://apis.io/schemas/sheevook-com/sheevook-com-schedule-requested/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sheevook Com Context](https://apis.io/jsonld/sheevook-com/sheevook-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sheevook API Rules](https://apis.io/rules/sheevook-com/sheevook-com-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sheevook Authentication](https://apis.io/security/sheevook-com/sheevook-com-authentication/)
+- [Sheevook Domain Security](https://apis.io/security/sheevook-com/sheevook-com-domain-security/)
+- [Sheevook Trust Center](https://apis.io/security/sheevook-com/sheevook-com-trust-center/)
+- [Sheevook Vulnerability Disclosure](https://apis.io/security/sheevook-com/sheevook-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Sheevook Plans Pricing](https://apis.io/plans/sheevook-com/sheevook-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sheevook.com)
+- [Documentation](https://sheevook.com/developers/api)
+- [Getting started](https://sheevook.com/blog/cheapest-social-media-scheduler)
+- [Pricing](https://sheevook.com/pricing)
+- [Blog](https://sheevook.com/blog)
+- [Security](https://sheevook.com/security)
+- [Terms of service](https://sheevook.com/terms)
+- [Privacy policy](https://sheevook.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 63.1** — strong · rubric 0.27.0 · scored 2026-12-22
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 67.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 18.4 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 81.1 |
+
+**Agent readiness 67.5** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sheevook-com/](https://apis.io/providers/sheevook-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sheevook: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sheevook-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
